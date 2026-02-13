@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOUD MIC MASTERCLASS // THE ARCHIVE</title>
+
+    <!-- SEO & Social Meta Tags -->
+    <meta name="description"
+        content="The definitive professional guide to loud micing in 2026. From foundations to advanced WebRTC engine logic, Master Set Logic, and binary patching.">
+    <meta name="keywords"
+        content="loud mic, discord loud, audio engine, webrtc, 32-bit float, master sets, librediscord">
+    <meta property="og:title" content="LOUD MIC MASTERCLASS // THE ARCHIVE">
+    <meta property="og:description"
+        content="Official 2026 Transmission: The science of getting louder. Master the engine, the tools, and the logic.">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#D4AF37">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=JetBrains+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            light: '#F8E391',
+                            DEFAULT: '#D4AF37',
+                            dark: '#AA882E',
+                            muted: '#4A3D1B'
+                        },
+                        onyx: '#050505',
+                        charcoal: '#0F0F0F'
+                    },
+                    fontFamily: {
+                        outfit: ['Outfit', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-onyx text-gray-400 font-outfit selection:bg-gold selection:text-black overflow-x-hidden">
+    <!-- Shimmer Background -->
+    <div
+        class="fixed inset-0 pointer-events-none bg-[radial-gradient(circle_at_50%_-20%,#4A3D1B_0%,#050505_70%)] opacity-50 z-0">
+    </div>
+
+    <nav class="fixed top-0 w-full z-50 bg-onyx/90 backdrop-blur-xl border-b border-gold/10">
+        <div class="max-w-7xl mx-auto px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div
+                    class="w-10 h-10 border-2 border-gold flex items-center justify-center text-gold font-bold shadow-[0_0_15px_rgba(212,175,55,0.3)]">
+                    AK</div>
+                <span class="text-white font-bold tracking-tighter uppercase text-lg hidden sm:block">Loud Mic
+                    Guide</span>
+            </div>
+            <div class="flex gap-6 md:gap-10 text-[9px] md:text-[10px] font-mono uppercase tracking-[0.2em]">
+                <a href="#foundations" class="text-gold hover:text-white transition-all">Foundations</a>
+                <a href="#engine" class="text-gold hover:text-white transition-all">Engine</a>
+                <a href="#toolkit" class="text-gold hover:text-white transition-all">Toolkit</a>
+                <a href="#method" class="text-gold hover:text-white transition-all">Method</a>
+                <a href="#vault" class="text-gold hover:text-white transition-all">Vault</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="relative z-10">
+        <!-- Hero Section -->
+        <section class="min-h-screen flex items-center justify-center pt-20 px-6">
+            <div class="max-w-5xl mx-auto text-center">
+                <div
+                    class="inline-flex items-center gap-3 px-4 py-2 bg-gold/10 border border-gold/30 text-gold text-xs font-mono uppercase mb-8">
+                    <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+                    Professional Knowledge Base // 2026 Edition
+                </div>
+                <h1 class="text-6xl md:text-9xl font-black text-white mb-8 tracking-tighter leading-tight uppercase">
+                    THE <span
+                        class="bg-gradient-to-b from-gold-light via-gold to-gold-dark bg-clip-text text-transparent italic shimmer-text">ARCHIVE</span><br>OF
+                    LOUD
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-500 font-light mb-12 max-w-2xl mx-auto leading-relaxed italic">
+                    "From noobie to master level. Everything you need to understand the science of getting louder."
+                </p>
+                <div class="flex flex-col md:flex-row gap-6 justify-center">
+                    <a href="#foundations"
+                        class="px-12 py-5 bg-gold text-black font-black text-lg uppercase shadow-[0_0_30px_rgba(212,175,55,0.4)] hover:shadow-[0_0_50px_rgba(212,175,55,0.6)] transition-all">
+                        Noobie Starts Here
+                    </a>
+                    <a href="#engine"
+                        class="px-12 py-5 border-2 border-gold text-gold font-black text-lg uppercase hover:bg-gold hover:text-black transition-all">
+                        Pro Tech Deep-Dive
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tier 1: Foundations (For Noobies) -->
+        <section id="foundations" class="py-32 px-6 border-t border-gold/10">
+            <div class="max-w-7xl mx-auto">
+                <div class="flex flex-col items-center mb-20 text-center">
+                    <h2 class="text-gold font-mono text-sm uppercase tracking-[0.5em] mb-4">Tier 01</h2>
+                    <h3 class="text-5xl md:text-7xl font-black text-white uppercase tracking-tighter mb-6">THE
+                        FOUNDATIONS</h3>
+                    <p class="text-gray-500 max-w-xl">The beginner's checklist. If you don't have these, you're already
+                        behind.</p>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="p-8 bg-charcoal border border-gold/5 group hover:border-gold/20 transition-all">
+                        <div
+                            class="w-12 h-12 bg-gold/10 border border-gold/20 flex items-center justify-center mb-6 text-gold group-hover:bg-gold group-hover:text-black transition-all">
+                            <i data-lucide="mic"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white uppercase mb-4 tracking-tighter">01. Hardware</h4>
+                        <p class="text-sm text-gray-500 leading-relaxed">
+                            You need a microphone with a capable **Preamp** or **USB Interface**. Budget microphones
+                            often have built-in "limiters" in their drivers that kill gain. A Stereo Headset is
+                            mandatory for countering.
+                        </p>
+                        <div
+                            class="mt-4 p-4 bg-gold/5 border border-gold/10 text-[10px] font-mono text-gold leading-tight uppercase">
+                            <span class="block mb-2 font-bold underline">Recommended Gear:</span>
+                            - HyperX QuadCast S<br>
+                            - Blue Yeti X<br>
+                            - Blue Yeti Classic<br>
+                            - High-end popular headsets
+                        </div>
+                    </div>
+                    <div
+                        class="p-8 bg-charcoal border border-gold/5 group hover:border-gold/20 transition-all text-gold">
+                        <div
+                            class="w-12 h-12 bg-gold/10 border border-gold/20 flex items-center justify-center mb-6 text-gold group-hover:bg-gold group-hover:text-black transition-all">
+                            <i data-lucide="layers"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white uppercase mb-4 tracking-tighter">02. Software (VST)</h4>
+                        <p class="text-sm text-gray-400 leading-relaxed">
+                            **VST Plugins** are the building blocks of a "Set." You'll need a host like APO (Equalizer
+                            APO) or a DAW (FL Studio/Ableton) to route your mic through these plugins before it hits
+                            Discord.
+                        </p>
+                    </div>
+                    <div class="p-8 bg-gold text-black shadow-[0_0_20px_rgba(212,175,55,0.2)]">
+                        <div class="w-12 h-12 bg-black text-gold flex items-center justify-center mb-6">
+                            <i data-lucide="check-circle"></i>
+                        </div>
+                        <h4 class="text-xl font-black uppercase mb-4 tracking-tighter">03. The Core Concept</h4>
+                        <p class="text-sm leading-relaxed font-bold">
+                            "Loud Mic" is about signal manipulation. You aren't just making it louder; you are expanding
+                            the dynamic range to fill Discord's 16-bit container to its absolute threshold.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tier 2: The Audio Engine (Pro Tech) -->
+        <section id="engine" class="py-32 px-6 bg-[#080808] relative overflow-hidden">
+            <div class="absolute inset-0 opacity-5 pointer-events-none">
+                <div
+                    class="h-full w-full bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-50">
+                </div>
+            </div>
+
+            <div class="max-w-7xl mx-auto relative">
+                <div class="grid lg:grid-cols-2 gap-20 items-center">
+                    <div class="order-2 lg:order-1">
+                        <div class="bg-onyx border border-gold/20 p-10 md:p-16 relative shadow-2xl">
+                            <h3
+                                class="text-3xl font-black text-white uppercase italic mb-10 border-b border-gold/20 pb-6 tracking-tighter">
+                                The Science of the "Cap"</h3>
+
+                            <div class="space-y-10">
+                                <div class="flex gap-6">
+                                    <div class="text-gold font-mono text-xl shrink-0">16-BIT</div>
+                                    <div>
+                                        <h4 class="text-white font-bold uppercase text-xs mb-2">Integer Bottleneck</h4>
+                                        <p class="text-xs text-gray-500 leading-relaxed">Discord's output node is
+                                            strictly 16-bit. This means there are only **65,536** discrete values to
+                                            represent sound. Once you hit the top value, the audio flatlines (squares
+                                            off).</p>
+                                    </div>
+                                </div>
+                                <div class="flex gap-6">
+                                    <div class="text-gold font-mono text-xl shrink-0">FLOAT</div>
+                                    <div>
+                                        <h4 class="text-white font-bold uppercase text-xs mb-2">32-bit Internal Logic
+                                        </h4>
+                                        <p class="text-xs text-gray-500 leading-relaxed">Internally, Discord uses
+                                            **32-bit Float** audio, allowing for over **1,500dB** of range. **Fun
+                                            Fact:** This logic only applies **pre-encoding** and is barely useful once
+                                            the signal hits the Opus exit-node, which squashes it back to the 16-bit
+                                            bottleneck.</p>
+                                    </div>
+                                </div>
+                                <div class="flex gap-6">
+                                    <div class="text-gold font-mono text-xl shrink-0">UNCAP</div>
+                                    <div>
+                                        <h4 class="text-white font-bold uppercase text-xs mb-2">Removing the Gate</h4>
+                                        <p class="text-xs text-gray-500 leading-relaxed">Default Discord has a "Voice
+                                            Processing" layer that acts as a hard limiter and noise gate. **Uncapping**
+                                            manually removes these logic gates from the memory of the Discord client.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="order-1 lg:order-2">
+                        <h2 class="text-gold font-mono text-sm uppercase tracking-[0.5em] mb-4">Tier 02</h2>
+                        <h3 class="text-5xl md:text-7xl font-black text-white uppercase tracking-tighter mb-8 italic">
+                            THE ENGINE</h3>
+                        <p class="text-lg text-gray-400 leading-relaxed mb-10">
+                            Professional loud micing requires understanding the **WebRTC** stack that powers Discord.
+                            You aren't just fighting other people; you are fighting the math of the bit-depth container.
+                        </p>
+                        <ul class="space-y-4 text-sm font-mono text-gold/60 uppercase">
+                            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-gold rounded-full"></span>
+                                48kHz Sample Rate Threshold</li>
+                            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-gold rounded-full"></span>
+                                Internal Buffer Overrides</li>
+                            <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 bg-gold rounded-full"></span>
+                                Floating Point Gain Staging</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tier 3: The Toolkit (Advanced Definitions) -->
+        <section id="toolkit" class="py-32 px-6">
+            <div class="max-w-7xl mx-auto">
+                <div class="flex flex-col items-center mb-20 text-center">
+                    <h2 class="text-gold font-mono text-sm uppercase tracking-[0.5em] mb-4">Tier 03</h2>
+                    <h3 class="text-5xl md:text-7xl font-black text-white uppercase tracking-tighter mb-6">THE TOOLKIT
+                    </h3>
+                    <div class="h-1 w-32 bg-gold"></div>
+                </div>
+
+                <div class="grid lg:grid-cols-3 gap-12">
+                    <!-- Hooks -->
+                    <div class="relative group">
+                        <div
+                            class="absolute -inset-0.5 bg-gradient-to-b from-gold/30 to-transparent blur opacity-0 group-hover:opacity-100 transition duration-500">
+                        </div>
+                        <div class="relative p-10 bg-onyx border border-gold/10 h-full flex flex-col">
+                            <h4 class="text-2xl font-black text-white uppercase mb-6 italic tracking-tighter">01. Hooks
+                            </h4>
+                            <p class="text-sm text-gray-400 mb-8 leading-relaxed">
+                                A **Hook** is a dynamic injector (DLL) that finds the Discord voice thread and injects
+                                code into its functions.
+                            </p>
+                            <div class="mt-auto space-y-4">
+                                <div
+                                    class="px-3 py-1 bg-gold/5 border border-gold/20 text-[10px] uppercase text-gold w-fit font-mono">
+                                    Real-time Injection</div>
+                                <p class="text-xs text-gray-500 italic">"Pros: Comes with a GUI for setting gain. Cons:
+                                    Heavy resource draw, detectable, often skidded."</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Patchers -->
+                    <div class="relative group">
+                        <div class="absolute -inset-0.5 bg-gold/50 blur opacity-20 transition duration-500"></div>
+                        <div
+                            class="relative p-10 bg-onyx border-2 border-gold h-full flex flex-col shadow-[0_0_30px_rgba(212,175,55,0.1)]">
+                            <h4 class="text-2xl font-black text-white uppercase mb-6 italic tracking-tighter">02.
+                                Patchers</h4>
+                            <p class="text-sm text-gray-400 mb-8 leading-relaxed">
+                                A **Patcher** is a stand-alone EXE that modifies Discord's binary code in memory *once*
+                                and then closes itself.
+                            </p>
+                            <div class="mt-auto space-y-4">
+                                <div
+                                    class="px-3 py-1 bg-gold text-black text-[10px] uppercase font-bold w-fit font-mono">
+                                    Memory Editing</div>
+                                <p class="text-xs text-gold/80 italic font-bold">"Verdict: The best for stability. Run
+                                    it, it uncaps Discord, then you control your setups via your own plugins."</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Modules -->
+                    <div class="relative group">
+                        <div
+                            class="absolute -inset-0.5 bg-gradient-to-b from-gold/30 to-transparent blur opacity-0 group-hover:opacity-100 transition duration-500">
+                        </div>
+                        <div class="relative p-10 bg-onyx border border-gold/10 h-full flex flex-col text-gold">
+                            <h4 class="text-2xl font-black text-white uppercase mb-6 italic tracking-tighter">03.
+                                Modules</h4>
+                            <p class="text-sm text-gray-400 mb-8 leading-relaxed">
+                                **Modules** are pre-patched system files (`.node`) that you manually replace in the
+                                Discord app folder.
+                            </p>
+                            <div class="mt-auto space-y-4">
+                                <div
+                                    class="px-3 py-1 bg-gold/5 border border-gold/20 text-[10px] uppercase text-gold w-fit font-mono">
+                                    Binary Replacement</div>
+                                <p class="text-xs text-gray-500 italic">"The Final Form. No extra software running.
+                                    Discord just loads an naturally filterless voice engine."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tier 3.5: Native Patching & Clients -->
+        <section id="patching" class="py-32 px-6 bg-[#080808] border-y border-gold/5">
+            <div class="max-w-7xl mx-auto">
+                <div class="grid lg:grid-cols-2 gap-20">
+                    <div>
+                        <h2 class="text-gold font-mono text-sm uppercase tracking-[0.5em] mb-4">Tier 03.5</h2>
+                        <h3 class="text-5xl font-black text-white uppercase tracking-tighter mb-8 italic">NATIVE OFFSETS
+                        </h3>
+                        <p class="text-gray-400 leading-relaxed mb-10">
+                            Binary patching is the process of modifying the Discord **voice engine** directly. While
+                            many "skidded" patchers claim hundreds of offsets, only three truly matter for a
+                            professional set.
+                        </p>
+
+                        <div class="space-y-4">
+                            <div class="p-6 bg-onyx border-l-4 border-gold group hover:bg-gold/5 transition-all">
+                                <h4 class="text-gold font-bold uppercase text-xs mb-2">01. AEC_BYPASS (Echo
+                                    Cancellation)</h4>
+                                <p class="text-[10px] text-gray-500 uppercase font-mono">"The most critical offset.
+                                    Bypassing AEC prevents Discord from ducking your audio when others speak."</p>
+                            </div>
+                            <div class="p-6 bg-onyx border-l-4 border-gold group hover:bg-gold/5 transition-all">
+                                <h4 class="text-gold font-bold uppercase text-xs mb-2">02. ANS_DEFEAT (Noise
+                                    Suppression)</h4>
+                                <p class="text-[10px] text-gray-500 uppercase font-mono">"Defeats the noise gate. This
+                                    allows high-frequency distortion and 'loudness' to pass through unfiltered."</p>
+                            </div>
+                            <div class="p-6 bg-onyx border-l-4 border-gold group hover:bg-gold/5 transition-all">
+                                <h4 class="text-gold font-bold uppercase text-xs mb-2">03. AGC_LOCK (Gain Control)</h4>
+                                <p class="text-[10px] text-gray-500 uppercase font-mono">"Locks the internal gain.
+                                    Prevents Discord from automatically lowering your volume when you peak."</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-gold text-black p-12 shadow-2xl relative overflow-hidden">
+                        <div class="absolute -top-10 -right-10 w-40 h-40 bg-black/10 rounded-full blur-3xl"></div>
+                        <h3 class="text-3xl font-black uppercase italic mb-6 tracking-tighter">THE CLIENT CHOICE</h3>
+                        <div class="mb-10 p-6 border-2 border-black bg-black/5">
+                            <h4 class="text-xl font-bold uppercase mb-2">LIBREDISCORD</h4>
+                            <p class="text-sm leading-relaxed font-bold">
+                                "The only client that matters in 2026. Built-in high-fidelity encoders, independent
+                                stereo dynamics, and native priority bypass. If you aren't using LibreDiscord, you are
+                                fighting with a handicap."
+                            </p>
+                        </div>
+                        <ul class="space-y-4 text-[10px] font-black uppercase tracking-widest italic">
+                            <li class="flex items-center gap-2"><i data-lucide="zap" class="w-4 h-4"></i> Complexity 10
+                                Encoding</li>
+                            <li class="flex items-center gap-2"><i data-lucide="zap" class="w-4 h-4"></i> Uncapped
+                                Stereo Bitrate</li>
+                            <li class="flex items-center gap-2"><i data-lucide="zap" class="w-4 h-4"></i> Global
+                                Priority Injection</li>
+                        </ul>
+                        <div class="mt-12 text-center">
+                            <span class="text-[8px] font-mono uppercase tracking-[0.5em] opacity-40">Verdicts Based on
+                                Technical Superiority</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tier 4: Master Set Logic (How to Make Sets) -->
+        <section id="method" class="py-32 px-6 bg-gold text-black relative">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-black font-mono text-sm uppercase tracking-[0.5em] mb-4 text-center">Tier 04</h2>
+                <h3 class="text-6xl md:text-8xl font-black text-center uppercase tracking-tighter mb-4 italic">MASTER
+                    SET LOGIC</h3>
+                <p class="text-center font-mono text-xs uppercase font-black tracking-[0.2em] mb-16">How to Make Sets //
+                    Step-by-Step Walkthrough</p>
+
+                <div class="space-y-6">
+                    <!-- Step 1 -->
+                    <div
+                        class="group flex flex-col md:flex-row gap-8 items-center p-8 border-2 border-black hover:bg-black hover:text-white transition-all">
+                        <div class="text-5xl font-black italic group-hover:text-gold shrink-0">01</div>
+                        <div>
+                            <h4 class="text-2xl font-black uppercase tracking-tighter mb-2">GAIN STAGING (THE BASE)</h4>
+                            <p class="text-sm leading-relaxed">
+                                "Only **APO Preamp** or a Discord Hacked Preamp is good. Everything else is useless
+                                filler." You must have a clean, stable system gain before applying effects.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Step 2 -->
+                    <div
+                        class="group flex flex-col md:flex-row gap-8 items-center p-8 border-2 border-black hover:bg-black hover:text-white transition-all">
+                        <div class="text-5xl font-black italic group-hover:text-gold shrink-0">02</div>
+                        <div>
+                            <h4 class="text-2xl font-black uppercase tracking-tighter mb-2">EQUALIZATION (THE SHAPE)
+                            </h4>
+                            <p class="text-sm leading-relaxed">
+                                Use filters to achieve **extreme clarity**. However, do not "ruin" your audio by
+                                over-filtering. Avoid thinning your voice so much that it loses its dominance. High-end
+                                presence with a solid base is the goal.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Step 3 -->
+                    <div
+                        class="group flex flex-col md:flex-row gap-8 items-center p-8 border-2 border-black hover:bg-black hover:text-white transition-all">
+                        <div class="text-5xl font-black italic group-hover:text-gold shrink-0">03</div>
+                        <div>
+                            <h4 class="text-2xl font-black uppercase tracking-tighter mb-2">WIDENESS (THE SPHERE)</h4>
+                            <p class="text-sm leading-relaxed">
+                                Apply **Wideness Logic** before panning. This expands your presence across the stereo
+                                field, making it harder to "spot" your exact location.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Step 4 -->
+                    <div
+                        class="group flex flex-col md:flex-row gap-8 items-center p-8 border-2 border-black hover:bg-black hover:text-white transition-all">
+                        <div class="text-5xl font-black italic group-hover:text-gold shrink-0">04</div>
+                        <div>
+                            <h4 class="text-2xl font-black uppercase tracking-tighter mb-2">PANNING (THE MOVEMENT)</h4>
+                            <p class="text-sm leading-relaxed">
+                                **Stereo Logic** (Quickhaas, Effector, Delay channels). Move your signal around. If you
+                                stay stationary, you get countered. **"Pans move, logic wins."**
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Step 5 -->
+                    <div
+                        class="group flex flex-col md:flex-row gap-8 items-center p-8 border-2 border-black hover:bg-black hover:text-white transition-all">
+                        <div class="text-5xl font-black italic group-hover:text-gold shrink-0">05</div>
+                        <div>
+                            <h4 class="text-2xl font-black uppercase tracking-tighter mb-2">REVERB (PRIORITY TIER)</h4>
+                            <p class="text-sm leading-relaxed">
+                                Reverb can be used as a way to **lower people** and gain Priority in the audio stack.
+                                However, it should **not be used always** because there are specific ways to counter it.
+                                Use it strategically to claim the space.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-20 p-10 border-4 border-black bg-black text-gold text-center">
+                    <h5 class="text-2xl font-black uppercase mb-4 tracking-[0.5em]">PRIORITY PROTOCOLS</h5>
+                    <p class="text-sm italic font-bold mb-6">"Saying a word immediately after somebody says something
+                        can give you Priority. Success isn't just about sets, it's about timing."</p>
+                    <div class="h-px w-32 bg-gold/20 mx-auto mb-6"></div>
+                    <p class="text-xs uppercase font-mono tracking-widest text-gray-500">
+                        Pattern Verdict: Use Cardioid/Stereo. Maintain dominance and clarity at all times.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tier 5: The Pro Vault (Specs & Logic) -->
+        <section id="vault" class="py-32 px-6">
+            <div class="max-w-7xl mx-auto">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-24 gap-10">
+                    <div>
+                        <h2 class="text-gold font-mono text-sm uppercase tracking-[0.5em] mb-4">Tier 05</h2>
+                        <h3
+                            class="text-6xl md:text-8xl font-black text-white uppercase italic tracking-tighter leading-none mb-4">
+                            THE VAULT</h3>
+                    </div>
+                    <div
+                        class="p-4 bg-gold shadow-[0_0_20px_rgba(212,175,55,0.2)] text-black font-mono text-[10px] items-center gap-4 flex uppercase font-black">
+                        <i data-lucide="shield-check"></i> Verified Logic 2026
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-10 mb-20 text-center">
+                    <div class="bg-charcoal p-12 border-b-4 border-gold">
+                        <h4
+                            class="text-xl font-bold text-white mb-6 uppercase italic tracking-[0.2em] border-b border-gold/10 pb-4">
+                            Close Panning</h4>
+                        <div class="text-5xl font-black text-gold mb-6">0.1 - 0.9</div>
+                        <div class="text-[10px] font-mono text-gray-500 uppercase leading-relaxed">"The immediate
+                            proximity range. Used for tight, focused pressure in the ear."</div>
+                    </div>
+                    <div class="bg-charcoal p-12 border-b-4 border-gold shadow-2xl relative">
+                        <div
+                            class="absolute -top-4 left-1/2 -translate-x-1/2 bg-gold text-black px-4 py-1 text-[8px] font-bold uppercase tracking-widest">
+                            Standard Spec</div>
+                        <h4
+                            class="text-xl font-bold text-white mb-6 uppercase italic tracking-[0.2em] border-b border-gold/10 pb-4">
+                            Normal Panning</h4>
+                        <div class="text-5xl font-black text-gold mb-6">1.0 - 1.7</div>
+                        <div class="text-[10px] font-mono text-gray-500 uppercase leading-relaxed">"The competitive
+                            standard. Provides enough movement to defeat basic static listeners."</div>
+                    </div>
+                    <div class="bg-charcoal p-12 border-b-4 border-gold">
+                        <h4
+                            class="text-xl font-bold text-white mb-6 uppercase italic tracking-[0.2em] border-b border-gold/10 pb-4">
+                            Deep Panning</h4>
+                        <div class="text-5xl font-black text-gold mb-6">3.0+</div>
+                        <div class="text-[10px] font-mono text-gray-500 uppercase leading-relaxed">"Extreme precision
+                            range for complex spots. Requires technical mastery to track."</div>
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-10">
+                    <div class="p-10 border border-gold/10 bg-onyx">
+                        <h5 class="text-gold font-bold uppercase mb-6 tracking-widest border-b border-gold/10 pb-2">
+                            Favorite Stereo Plugs</h5>
+                        <ul class="space-y-6 text-sm">
+                            <li class="flex justify-between items-start gap-10">
+                                <div>
+                                    <span class="block text-white font-bold uppercase">Quickhaas</span>
+                                    <span class="block text-xs text-gray-500 mt-1">Excellent for Wide to Mono
+                                        transformations.</span>
+                                </div>
+                                <span
+                                    class="text-[10px] font-mono text-gold px-2 py-1 bg-gold/5 border border-gold/20 shrink-0 uppercase">Verified</span>
+                            </li>
+                            <li class="flex justify-between items-start gap-10">
+                                <div>
+                                    <span class="block text-white font-bold uppercase">Effector</span>
+                                    <span class="block text-xs text-gray-500 mt-1">Stereo only. Reaches unique spatial
+                                        spots instantly.</span>
+                                </div>
+                                <span
+                                    class="text-[10px] font-mono text-gold px-2 py-1 bg-gold/5 border border-gold/20 shrink-0 uppercase">Verified</span>
+                            </li>
+                            <li class="flex justify-between items-start gap-10">
+                                <div>
+                                    <span class="block text-white font-bold uppercase">GFM Psy Pan</span>
+                                    <span class="block text-xs text-gray-500 mt-1">Maximum versatility
+                                        (Stereo/Mono/Front).</span>
+                                </div>
+                                <span
+                                    class="text-[10px] font-mono text-gold px-2 py-1 bg-gold/5 border border-gold/20 shrink-0 uppercase">Verified</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="p-10 bg-gold/5 border border-gold/30 relative">
+                        <div class="absolute top-0 right-0 p-4 opacity-10">
+                            <i data-lucide="info" class="w-16 h-16 text-gold"></i>
+                        </div>
+                        <h5 class="text-gold font-bold uppercase mb-6 tracking-widest border-b border-gold/20 pb-2">
+                            Anti-Scam Protocol</h5>
+                        <p class="text-sm italic leading-relaxed text-gray-300 mb-8">
+                            "In 2026, scammers sell open-source patchers as 'Custom Methods.' If a patcher claims to go
+                            louder than the Discord bit-depth cap... it's a lie. Math dictates the ceiling."
+                        </p>
+                        <div class="p-6 bg-onyx border-l-4 border-gold">
+                            <h6 class="text-gold font-bold uppercase text-[10px] mb-2">Red Flags:</h6>
+                            <ul class="text-[10px] space-y-2 text-gray-500 uppercase font-mono tracking-tighter">
+                                <li>- "Guaranteed shift" claims (Social Engineering)</li>
+                                <li>- Paid "Custom Hooks" based on ExampleHook</li>
+                                <li>- Private "Cypher Modules" are the only exception</li>
+                            </ul>
+                        </div>
+                        <div class="mt-8 text-center">
+                            <div class="text-gold font-black uppercase text-xl italic tracking-tighter">"INVEST IN SETS,
+                                NOT TOOLS."</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="py-24 bg-onyx border-t border-gold/20 transition-all hover:bg-[#080808]">
+        <div class="max-w-7xl mx-auto px-8 text-center flex flex-col items-center">
+            <div class="w-20 h-1 bg-gold mb-10 shimmer-bar"></div>
+            <div class="text-5xl font-black text-white italic uppercase tracking-tighter mb-4 shimmer-text">Made by AK
+            </div>
+            <p class="text-gold font-mono uppercase text-[11px] tracking-[0.5em] mb-16">The Final Archive //
+                Transmission 2026</p>
+
+            <div
+                class="grid md:grid-cols-4 gap-12 w-full pt-16 border-t border-gold/5 opacity-40 text-[10px] font-mono uppercase tracking-widest">
+                <div class="flex flex-col gap-2"><span class="text-gold">Encryption</span>SHA-512 SECURE</div>
+                <div class="flex flex-col gap-2"><span class="text-gold">Status</span>UNCAPPED / FILTERLESS</div>
+                <div class="flex flex-col gap-2"><span class="text-gold">Node</span>WebRTC 2026_GEN</div>
+                <div class="flex flex-col gap-2"><span class="text-gold">Protocol</span>MASTER-DOC-2026</div>
+            </div>
+
+            <p class="mt-20 text-[9px] text-gray-600 font-mono uppercase italic max-w-xl mx-auto leading-relaxed">
+                "Methods won't make you loud anymore and you won't ever drown anyone again using a new method. Take your
+                money somewhere else besides Discord.com."
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        // Smooth scroll implementation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
